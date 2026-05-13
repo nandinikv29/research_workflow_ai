@@ -7,3 +7,5 @@ __pycache__/
 reports/
 
 *.pyc
+
+.DS_Store
